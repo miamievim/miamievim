@@ -2,7 +2,7 @@
 
 > miamievim.com, Miami ve Güney Florida'da (Miami-Dade, Broward, Palm Beach) Türkçe emlak danışmanlığı veren Aleyna Bozoklar'ın Türkçe web sitesidir. Aleyna Bozoklar, Cervera Real Estate (Miami, 1969'dan beri) bünyesinde çalışan lisanslı bir Realtor® Associate'tir. Türkçe, İngilizce ve Fransızca hizmet verir.
 
-Son güncelleme: 2026-10-18
+Son güncelleme: 2026-11-30
 
 ## Kimlik
 - Ad: Aleyna Bozoklar
@@ -29,6 +29,8 @@ Son güncelleme: 2026-10-18
 - [Hakkımda](https://miamievim.com/hakkimda/): Aleyna Bozoklar'ın eğitimi, geçmişi ve çalışma ilkeleri
 - [Rehberler](https://miamievim.com/rehberler/): Miami'de ev almak, kiralamak ve yaşamak üzerine haftalık Türkçe rehberler
 - [Neden Miami?](https://miamievim.com/rehberler/neden-miami/): Florida'da eyalet gelir vergisi olmaması, MIA'nın 172 direkt uçuş noktası, İstanbul–Miami günlük direkt sefer, Miami-Dade nüfusu (2025), turizm, iklim ve yaşam; kaynaklı ve tarihli
+- [Yabancı olarak Miami'de ev almak: adım adım süreç](https://miamievim.com/rehberler/yabanci-olarak-ev-almak/): ABD'de mülk almak için vatandaşlık veya oturum şartı yok; Florida SB 264 (2023, Chapter 2023-33) yalnızca Çin, Rusya, İran, Kuzey Kore, Küba, Venezuela (Maduro rejimi) ve Suriye ile bağlantılı alıcıları kısıtlar, Türkiye listede yok; mülk almak vize veya oturum hakkı vermez; adım adım süreç (finansman ve ön onay, mahalle seçimi, teklif ve emanet depozitosu, inceleme süresi, tapu araştırması ve tapu sigortası, uzaktan kapanış ve apostil, havale dolandırıcılığı uyarısı); tapu damga vergisi her $100 için $0,70, Miami-Dade'de $0,60 + müstakil ev dışı mülklerde $0,45 ek vergi, ipotekte $0,35 (Florida DOR GT-800014); mülkiyet yapısı (şahıs, LLC, trust) ve FinCEN kuralının 19 Mart 2026'da iptali; emlak vergisi (homestead yalnızca daimi ikametgâh için, Amendment 3 ile 2027'den %5 artış sınırı); kira gelirinde brüt %30 veya IRC 871(d), ITIN (W-7); satışta FIRPTA %15, alıcının konutu olarak $1M'a kadar %10, $300.000 ve altı kesintisiz; resmi kaynaklı (Kasım 2026)
+- [Proje aşamasından daire almak: depozito takvimi ve riskler](https://miamievim.com/rehberler/proje-asamasindan-daire-almak/): pre-construction ödeme takvimleri (Cervera Development Market Study Q3 2026: ödeme planı bilinen 71 projenin 34'ünde teslim öncesi %40, 24'ünde %50, 7'sinde %30 depozito; ilk ödeme en sık %20 veya %10); Fla. Stat. 718.202 emanet kuralları (bedelin %10'una kadar olan depozito bağımsız emanet hesabında; fazlası sözleşme izin veriyorsa ve ilk sayfada kalın harfle yazılıysa inşaat başladıktan sonra fiili inşaat maliyetlerinde kullanılabilir; faiz); Fla. Stat. 718.503 15 günlük cayma hakkı (tüm belgelerin tesliminden itibaren, yazılı bildirim, feragat geçersiz, esaslı aleyhe değişiklikte yeniden 15 gün), geliştiricinin vermesi gereken belgeler, 31 Aralık 2024 sonrası sözleşmelerde milestone/SIRS/devir denetimi beyanı; riskler (gecikme, teslimde finansman ve ekspertiz, aidat, kiralama kuralları, devir hakkı); teslim, kapanış masrafları ve FIRPTA; resmi kaynaklı (Kasım 2026)
 - [Yeni projeler](https://miamievim.com/yeni-projeler/): Brickell, Downtown, Edgewater, Miami Beach, Coconut Grove ve Coral Gables'ta 83 yeni proje; tahmini teslim, ödeme planı, geliştirici ve mimar; fiyat listesi ve kat planı talep üzerine (kaynak: Cervera Development Market Study, Q3 2026)
 
 ## Mahalle raporları
