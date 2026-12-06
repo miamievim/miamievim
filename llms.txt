@@ -2,7 +2,7 @@
 
 > miamievim.com, Miami ve Güney Florida'da (Miami-Dade, Broward, Palm Beach) Türkçe emlak danışmanlığı veren Aleyna Bozoklar'ın Türkçe web sitesidir. Aleyna Bozoklar, Cervera Real Estate (Miami, 1969'dan beri) bünyesinde çalışan lisanslı bir Realtor® Associate'tir. Türkçe, İngilizce ve Fransızca hizmet verir.
 
-Son güncelleme: 2026-10-18
+Son güncelleme: 2026-12-07
 
 ## Kimlik
 - Ad: Aleyna Bozoklar
@@ -29,6 +29,8 @@ Son güncelleme: 2026-10-18
 - [Hakkımda](https://miamievim.com/hakkimda/): Aleyna Bozoklar'ın eğitimi, geçmişi ve çalışma ilkeleri
 - [Rehberler](https://miamievim.com/rehberler/): Miami'de ev almak, kiralamak ve yaşamak üzerine haftalık Türkçe rehberler
 - [Neden Miami?](https://miamievim.com/rehberler/neden-miami/): Florida'da eyalet gelir vergisi olmaması, MIA'nın 172 direkt uçuş noktası, İstanbul–Miami günlük direkt sefer, Miami-Dade nüfusu (2025), turizm, iklim ve yaşam; kaynaklı ve tarihli
+- [Yabancı alıcı için konut kredisi (foreign national mortgage)](https://miamievim.com/rehberler/yabanci-alici-konut-kredisi/): ABD'de yaşamayan alıcılar için bankaların kendi foreign national kredi programları (Fannie Mae Selling Guide B2-2-02 yalnızca ABD'de yasal olarak bulunan daimi/geçici oturumluları kapsar); bankaların istediği belgeler, rezerv, ekspertiz; kondominyumda bina uygunluğu (Fannie Mae B4-2.1-03, 4 Kasım 2026: kritik onarım, 12 ay içinde daire başına $10.000'ı aşan finanse edilmemiş onarım, son 3 yıldaki denetim raporu); finansman şartı, Loan Estimate (başvurudan sonra 3 iş günü) ve Closing Disclosure (kapanıştan en az 3 iş günü önce, CFPB); Florida'da kredi senedinde her $100 için $0,35 damga vergisi ve binde 2 ipotek vergisi (Fla. Stat. 199.133); 30 yıllık sabit faiz ABD ortalaması %7,21, 15 yıllık %6,50 (Freddie Mac PMMS, 3 Aralık 2026); kur riski; resmi kaynaklı (Aralık 2026)
+- [LLC ile mülk almak: veraset vergisi ve yapı seçenekleri](https://miamievim.com/rehberler/llc-ile-mulk-almak/): şahıs, Florida LLC'si, yabancı şirket ve trust; ABD'de yerleşik olmayan yabancılar için veraset vergisi beyan eşiği $60.000 (Form 706-NA, IRS Haziran 2026), $1.000.000 üzeri %40 (26 USC 2001(c)), unified credit genellikle $13.000; ABD'nin veraset vergisi anlaşması olan 15 ülke arasında Türkiye yok (IRS, Eylül 2026); ABD şirketi hisseleri ABD'de, diğer şirket hisseleri ABD dışında varlık sayılır; Florida LLC kuruluşu $125, yıllık rapor $138,75, 1 Mayıs sonrası $538,75 (Sunbiz); yabancı sahipli tek ortaklı LLC için yıllık Form 5472 + şekli 1120, ceza $25.000; FinCEN 11 Ağustos 2026 nihai kuralıyla ABD şirketleri BOI bildiriminden muaf; sonradan şirkete devirde damga vergisi (Fla. Stat. 201.02); resmi kaynaklı (Aralık 2026)
 - [Yeni projeler](https://miamievim.com/yeni-projeler/): Brickell, Downtown, Edgewater, Miami Beach, Coconut Grove ve Coral Gables'ta 83 yeni proje; tahmini teslim, ödeme planı, geliştirici ve mimar; fiyat listesi ve kat planı talep üzerine (kaynak: Cervera Development Market Study, Q3 2026)
 
 ## Mahalle raporları
