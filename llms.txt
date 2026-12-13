@@ -2,7 +2,7 @@
 
 > miamievim.com, Miami ve Güney Florida'da (Miami-Dade, Broward, Palm Beach) Türkçe emlak danışmanlığı veren Aleyna Bozoklar'ın Türkçe web sitesidir. Aleyna Bozoklar, Cervera Real Estate (Miami, 1969'dan beri) bünyesinde çalışan lisanslı bir Realtor® Associate'tir. Türkçe, İngilizce ve Fransızca hizmet verir.
 
-Son güncelleme: 2026-10-18
+Son güncelleme: 2026-12-14
 
 ## Kimlik
 - Ad: Aleyna Bozoklar
@@ -29,6 +29,8 @@ Son güncelleme: 2026-10-18
 - [Hakkımda](https://miamievim.com/hakkimda/): Aleyna Bozoklar'ın eğitimi, geçmişi ve çalışma ilkeleri
 - [Rehberler](https://miamievim.com/rehberler/): Miami'de ev almak, kiralamak ve yaşamak üzerine haftalık Türkçe rehberler
 - [Neden Miami?](https://miamievim.com/rehberler/neden-miami/): Florida'da eyalet gelir vergisi olmaması, MIA'nın 172 direkt uçuş noktası, İstanbul–Miami günlük direkt sefer, Miami-Dade nüfusu (2025), turizm, iklim ve yaşam; kaynaklı ve tarihli
+- [Miami'de emlak vergisi ve homestead: Amendment 3 ile 2027'de ne değişiyor?](https://miamievim.com/rehberler/miami-emlak-vergisi-homestead/): emlak vergisinin hesaplanması (piyasa değeri, vergiye esas değer, muafiyet, millage); Miami-Dade 2026 önerilen oranlarında okul kurulu toplamı 6,6230 mill, ilçe geneli işletme 4,5740 mill; satıştan sonraki 1 Ocak'ta yeniden değerleme (Fla. Stat. 193.1555); homestead şartları (1 Ocak itibarıyla sahiplik ve sürekli konut, ABD vatandaşı veya daimi oturum, Florida'da yerleşik; başvuru 1 Mart); Save Our Homes sınırı 2026'da %2,7 (Florida DOR); portability $500.000'a kadar; Amendment 3 (3 Kasım 2026, yaklaşık %62 oy): okul dışı homestead muafiyeti 2027'de $150.000, 2028'de $250.000, homestead olmayan mülklerde yıllık artış sınırı 1 Ocak 2027'den itibaren %10'dan %5'e, 31 Aralık 2026 sonrası yerleşenler için beş yıl kuralı; homestead evin kiraya verilmesi; Miami-Dade ödeme takvimi (Kasım %4 … Şubat %1 indirim, 1 Nisan'da gecikme); resmi kaynaklı (Aralık 2026)
+- [Daire alırken milestone denetimi ve SIRS](https://miamievim.com/rehberler/kondominyum-milestone-sirs/): üç veya daha fazla katlı kondominyum binalarında milestone denetimi (30 yaş, yerel seçenekle 25, sonra her 10 yılda bir; aşama 1 ve 2; onarımlara 365 gün içinde başlama; Fla. Stat. 553.899), SIRS (çatı, yapı, yangın yalıtımı, tesisat, elektrik, su yalıtımı, pencere ve kapılar; en az 10 yılda bir; 1 Aralık 2024 sonrası bütçelerde rezervden feragat yok; HB 913 ile son tarih 31 Aralık 2025, milestone ile birlikte yapılanlar için 31 Aralık 2026; iki yıllık rezerv durdurma seçeneği), ikinci el satışta satıcının vermesi gereken belgeler ve 7 iş günü cayma hakkı, geliştiriciden alımda 15 gün (Fla. Stat. 718.503); 2026 yasama döneminde esasa ilişkin değişiklik yok; teklif öncesi kontrol listesi; resmi kaynaklı (Aralık 2026)
 - [Yeni projeler](https://miamievim.com/yeni-projeler/): Brickell, Downtown, Edgewater, Miami Beach, Coconut Grove ve Coral Gables'ta 83 yeni proje; tahmini teslim, ödeme planı, geliştirici ve mimar; fiyat listesi ve kat planı talep üzerine (kaynak: Cervera Development Market Study, Q3 2026)
 
 ## Mahalle raporları
