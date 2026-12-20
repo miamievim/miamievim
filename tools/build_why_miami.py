@@ -181,7 +181,7 @@ def main():
     <div class="wrap">
       <p class="eyebrow"><a href="/rehberler/">Rehberler</a> · Neden Miami?</p>
       <h1>Neden <em>Miami?</em></h1>
-      <nav class="subtabs" aria-label="Rehberler alt menüsü"><a href="/rehberler/">Tüm rehberler</a><a href="/rehberler/neden-miami/" aria-current="page">Neden Miami?</a></nav>
+      <nav class="subtabs" aria-label="Rehberler alt menüsü"><a href="/rehberler/">Tüm rehberler</a><a href="/rehberler/neden-miami/" aria-current="page">Neden Miami?</a><a href="/rehberler/miami-konut-piyasasi-2026/">2026 konut piyasası</a><a href="/rehberler/miami-tasinma-maliyeti/">Taşınma maliyeti</a></nav>
     </div>
   </section>
 
