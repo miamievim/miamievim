@@ -2,7 +2,7 @@
 
 > miamievim.com, Miami ve Güney Florida'da (Miami-Dade, Broward, Palm Beach) Türkçe emlak danışmanlığı veren Aleyna Bozoklar'ın Türkçe web sitesidir. Aleyna Bozoklar, Cervera Real Estate (Miami, 1969'dan beri) bünyesinde çalışan lisanslı bir Realtor® Associate'tir. Türkçe, İngilizce ve Fransızca hizmet verir.
 
-Son güncelleme: 2026-10-18
+Son güncelleme: 2026-12-28
 
 ## Kimlik
 - Ad: Aleyna Bozoklar
@@ -26,9 +26,12 @@ Son güncelleme: 2026-10-18
 - [Miami'de emlak yatırımı](https://miamievim.com/yatirim/): net getiri hesaplayıcısı; aidat, emlak vergisi, sigorta, kira kuralları ve FIRPTA
 - [Mahalle testi](https://miamievim.com/mahalle-testi/): Miami'ye yeni olanlar için 7 soruluk, şehri tanıyanlar için 9 soruluk iki test; size uygun üç Miami mahallesi
 - [Mahalle raporları](https://miamievim.com/mahalle-raporlari/): 121 bölgenin ücretsiz raporu (ad ve e-posta ile erişim)
+- [İlanlar](https://miamievim.com/ilanlar/): Miami-Dade, Broward ve Palm Beach'te satılık ve kiralık evler için MLS ilan talep formu; kriterlere uyan güncel ilanlar kat planı ve fiyat geçmişiyle gönderilir
 - [Hakkımda](https://miamievim.com/hakkimda/): Aleyna Bozoklar'ın eğitimi, geçmişi ve çalışma ilkeleri
-- [Rehberler](https://miamievim.com/rehberler/): Miami'de ev almak, kiralamak ve yaşamak üzerine haftalık Türkçe rehberler
+- [Rehberler](https://miamievim.com/rehberler/): Miami'de ev almak, satmak, kiralamak ve yaşamak üzerine Türkçe rehberler
 - [Neden Miami?](https://miamievim.com/rehberler/neden-miami/): Florida'da eyalet gelir vergisi olmaması, MIA'nın 172 direkt uçuş noktası, İstanbul–Miami günlük direkt sefer, Miami-Dade nüfusu (2025), turizm, iklim ve yaşam; kaynaklı ve tarihli
+- [Miami-Dade, Broward mı Palm Beach mi? Üç ilçe karşılaştırması](https://miamievim.com/rehberler/miami-dade-broward-palm-beach/): Kasım 2026 (MIAMI REALTORS®): müstakil ev medyanı Miami-Dade $700.000, Broward $650.000, Palm Beach $673.000; kondominyum medyanı $397.490, $257.000 ve $302.000; stok süresi, satış süresi ve nakit alım oranı; 2025 nüfus tahmini (Florida EDR); 12 bölgede medyan fiyat (Redfin, 28 Ekim 2026 erişimi), kira (Zillow, 26 Ekim 2026) ve 2025 emlak vergisi oranı (ilçe Property Appraiser'ları); Brightline istasyonları; okul, suç ve sel bilgisi için resmi kaynaklar
+- [Yabancı olarak Miami'de ev satmak: FIRPTA ve vergiler](https://miamievim.com/rehberler/yabanci-olarak-ev-satmak-firpta/): FIRPTA stopajı %15, alıcı konutta oturacaksa $300.000'e kadar %0 ve $300.000–1.000.000 arası %10 (IRS); Form 8288 için 20 gün, Form 8288-B için olağan 90 gün; sözleşme sonrası ITIN (W-7); 1040-NR ile mahsup ve iade; ABD–Türkiye vergi anlaşması; Florida tapu harcı her $100 için $0,70, Miami-Dade'de $0,60 + $0,45 ek vergi (Florida DOR); komisyonun pazarlığa açık olması (NAR); vergi tavsiyesi değildir
 - [Yeni projeler](https://miamievim.com/yeni-projeler/): Brickell, Downtown, Edgewater, Miami Beach, Coconut Grove ve Coral Gables'ta 83 yeni proje; tahmini teslim, ödeme planı, geliştirici ve mimar; fiyat listesi ve kat planı talep üzerine (kaynak: Cervera Development Market Study, Q3 2026)
 
 ## Mahalle raporları
